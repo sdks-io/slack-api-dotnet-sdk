@@ -2,7 +2,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio 15
 VisualStudioVersion = 15.0.26430.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SlackWebApi.Standard", "SlackWebApi.Standard/SlackWebApi.Standard.csproj", "{e0306d09-94c7-4a79-8d58-e3af6e0a372c}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SlackWebApi.Standard", "SlackWebApi.Standard/SlackWebApi.Standard.csproj", "{73885b6e-20dd-4a98-a81b-097853faf9ba}"
 EndProject
 Global
     GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -10,10 +10,10 @@ Global
         Release|Any CPU = Release|Any CPU
     EndGlobalSection
     GlobalSection(ProjectConfigurationPlatforms) = postSolution
-        {e0306d09-94c7-4a79-8d58-e3af6e0a372c}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-        {e0306d09-94c7-4a79-8d58-e3af6e0a372c}.Debug|Any CPU.Build.0 = Debug|Any CPU
-        {e0306d09-94c7-4a79-8d58-e3af6e0a372c}.Release|Any CPU.ActiveCfg = Release|Any CPU
-        {e0306d09-94c7-4a79-8d58-e3af6e0a372c}.Release|Any CPU.Build.0 = Release|Any CPU
+        {73885b6e-20dd-4a98-a81b-097853faf9ba}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {73885b6e-20dd-4a98-a81b-097853faf9ba}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {73885b6e-20dd-4a98-a81b-097853faf9ba}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {73885b6e-20dd-4a98-a81b-097853faf9ba}.Release|Any CPU.Build.0 = Release|Any CPU
     EndGlobalSection
     GlobalSection(SolutionProperties) = preSolution
         HideSolutionNode = FALSE
